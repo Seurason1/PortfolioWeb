@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  mediaVersion: "20261104c",
+  mediaVersion: "20261207a",
   heroVideos: ["Main_title/3.mp4", "Main_title/NewLevelSequence.mp4"],
   repository: {
     owner: "Seurason1",
@@ -48,9 +48,9 @@ window.PORTFOLIO_DATA = {
       productionPeriod: "2026.10",
       description: "6M 정도 크기의 석등을 제작했습니다. 거대한 크기로 인해 텍셀밀도가 낮아지는 것을 염두하여 RGB마스크 워크플로우를 활용해 봤습니다. 사용한 텍스처는 베이스 스캔 타일 텍스처 1세트, RGBA마스크맵 1장, 노멀맵 1장 입니다.  ",
       cover: "portfolio/Stone Lantern/webp/Sum.webp",
-      thumbnailRatio: "454 / 644",
+      thumbnailRatio: "1746 / 1536",
       images: [
-        "portfolio/Stone Lantern/webp/0.webp",
+        "portfolio/Stone Lantern/0_StoneLanternVid.mp4",
         "portfolio/Stone Lantern/webp/1.webp",
         "portfolio/Stone Lantern/webp/2.webp",
         "portfolio/Stone Lantern/webp/3.webp",
