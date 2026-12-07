@@ -97,9 +97,7 @@
   }
 
   function setHeroPlaylist(paths) {
-    const sorted = [...new Set(paths)].sort((a, b) =>
-      a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" })
-    );
+    const sorted = [...new Set(paths)];
     if (!sorted.length || JSON.stringify(sorted) === JSON.stringify(heroPlaylist)) {
       return;
     }
@@ -267,9 +265,13 @@
         .filter((item) => item.type === "blob" && /\.(png|jpe?g|webp|mp4|webm)$/i.test(item.path))
         .map((item) => item.path);
       const availableMedia = new Set(repositoryMedia);
-      setHeroPlaylist(repositoryMedia.filter((path) =>
+      const discoveredHeroVideos = repositoryMedia.filter((path) =>
         /^Main_title\/[^/]+\.(mp4|webm)$/i.test(path)
-      ));
+      ).sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+      setHeroPlaylist([
+        ...(data.heroVideos || []).filter((path) => availableMedia.has(path)),
+        ...discoveredHeroVideos
+      ]);
       const preferredMedia = repositoryMedia.filter((path) =>
         !/\.(png|jpe?g)$/i.test(path) ||
         !availableMedia.has(path.replace(/\.(png|jpe?g)$/i, ".webp"))

@@ -1,6 +1,10 @@
 window.PORTFOLIO_DATA = {
   mediaVersion: "20261207a",
-  heroVideos: ["Main_title/3.mp4", "Main_title/NewLevelSequence.mp4"],
+  heroVideos: [
+    "Main_title/3.mp4",
+    "Main_title/NewLevelSequence.mp4",
+    "portfolio/Stone Lantern/0_StoneLanternVid.mp4"
+  ],
   repository: {
     owner: "Seurason1",
     name: "PortfolioWeb",
