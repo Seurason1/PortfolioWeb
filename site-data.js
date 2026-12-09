@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  mediaVersion: "20261207a",
+  mediaVersion: "20261209a",
   heroVideos: [
     "Main_title/3.mp4",
     "Main_title/NewLevelSequence.mp4",
